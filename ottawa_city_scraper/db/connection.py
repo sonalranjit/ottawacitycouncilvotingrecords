@@ -50,6 +50,6 @@ def register_natural_sort(con: duckdb.DuckDBPyConnection) -> None:
         CREATE OR REPLACE TEMP MACRO natural_key(s) AS
         list_transform(
             regexp_extract_all(lower(coalesce(s, '')), '\d+|\D+'),
-            x -> CASE WHEN regexp_full_match(x, '\d+') THEN lpad(x, 12, '0') ELSE x END
+            lambda x: CASE WHEN regexp_full_match(x, '\d+') THEN lpad(x, 12, '0') ELSE x END
         )
     """)

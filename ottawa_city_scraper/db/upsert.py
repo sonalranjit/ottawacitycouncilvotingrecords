@@ -239,8 +239,9 @@ def _insert_agenda_item(
                 [item_id, url, title],
             )
 
-    for motion in item.get("motions", []):
-        _insert_motion(con, meeting_id, item_id, motion)
+    # The parser returns motions in document order; keep that order.
+    for position, motion in enumerate(item.get("motions", [])):
+        _insert_motion(con, meeting_id, item_id, motion, position)
 
     # Recurse into sub-items (nested agenda structure)
     for sub_item in item.get("sub_agendas_items", []):
@@ -325,6 +326,7 @@ def _insert_motion(
     meeting_id: str,
     item_id: str,
     motion: dict[str, Any],
+    position: int | None = None,
 ) -> None:
     motion_number = motion.get("motion_number", "")
     motion_text = motion.get("motion_text", "")
@@ -348,8 +350,8 @@ def _insert_motion(
         INSERT OR REPLACE INTO motions
             (motion_id, item_id, meeting_id, motion_number, motion_moved_by,
              motion_seconded_by, motion_text, motion_result, for_count, against_count,
-             vote_kind)
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+             vote_kind, motion_position)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
         [
             motion_id,
@@ -363,6 +365,7 @@ def _insert_motion(
             for_data.get("count", 0),
             against_data.get("count", 0),
             vote_kind,
+            position,
         ],
     )
 

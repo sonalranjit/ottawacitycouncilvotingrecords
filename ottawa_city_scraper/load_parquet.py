@@ -47,7 +47,7 @@ def load_parquet(run_dir: Path, con: duckdb.DuckDBPyConnection) -> None:
             logger.warning("  %s.parquet not found — skipping", table)
             continue
         con.execute(f"""
-            INSERT OR REPLACE INTO {table}
+            INSERT OR REPLACE INTO {table} BY NAME
             SELECT * FROM read_parquet('{parquet_file}')
         """)
         row_count = con.execute(

@@ -19,6 +19,7 @@ from pathlib import Path
 
 import duckdb
 
+from .db.connection import prepare_export_connection
 from .terms import CouncillorResolver, load_councillors, load_terms, term_for_date
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -118,8 +119,10 @@ def export_votes(
         FROM votes v
         JOIN motions  m  ON v.motion_id  = m.motion_id
         JOIN meetings mt ON m.meeting_id = mt.meeting_id
+        LEFT JOIN agenda_items ai ON m.item_id = ai.item_id
         WHERE v.councillor_name = ?
-        ORDER BY mt.meeting_date DESC, m.motion_number
+        ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(ai.agenda_item_number),
+                 m.motion_position, natural_key(m.motion_number), m.motion_id
         """,
         [initial],
     ).fetchall()
@@ -196,6 +199,7 @@ def main() -> None:
         return
 
     con = duckdb.connect(args.db, read_only=True)
+    prepare_export_connection(con)
 
     if args.all:
         out_dir = Path(args.output_dir)

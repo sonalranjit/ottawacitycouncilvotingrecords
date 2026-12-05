@@ -33,6 +33,7 @@ from pathlib import Path
 
 import duckdb
 
+from .db.connection import prepare_export_connection
 from .terms import CouncillorResolver, current_term, latest_term_entry, load_councillors, load_terms, term_for_date
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -214,7 +215,7 @@ def export_date_file(
             ai.title
         FROM agenda_items ai
         WHERE ai.meeting_id IN ({placeholders})
-        ORDER BY ai.meeting_id, ai.agenda_item_number
+        ORDER BY ai.meeting_id, natural_key(ai.agenda_item_number)
         """,
         meeting_ids,
     ).fetchall()
@@ -254,7 +255,7 @@ def export_date_file(
             mo.vote_kind
         FROM motions mo
         WHERE mo.meeting_id IN ({placeholders})
-        ORDER BY mo.item_id, mo.motion_number
+        ORDER BY mo.item_id, mo.motion_position, natural_key(mo.motion_number), mo.motion_id
         """,
         meeting_ids,
     ).fetchall()
@@ -396,7 +397,8 @@ def export_councillor_file(
         JOIN meetings mt    ON m.meeting_id  = mt.meeting_id
         JOIN agenda_items ai ON m.item_id    = ai.item_id
         WHERE v.councillor_name = ?
-        ORDER BY mt.meeting_date DESC, m.motion_number
+        ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(ai.agenda_item_number),
+                 m.motion_position, natural_key(m.motion_number), m.motion_id
         """,
         [initial],
     ).fetchall()
@@ -447,7 +449,8 @@ def export_councillor_file(
         JOIN meetings mt    ON m.meeting_id = mt.meeting_id
         WHERE TRIM(REGEXP_REPLACE(m.motion_moved_by, '^(member|councillor|vice-chair|chair)\s+', '', 'i'))
               IN (?, ?)
-        ORDER BY mt.meeting_date DESC, m.motion_number
+        ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(ai.agenda_item_number),
+                 m.motion_position, natural_key(m.motion_number), m.motion_id
         """,
         [initial, councillor["full_name"]],
     ).fetchall()
@@ -525,7 +528,8 @@ def export_rss_feed(con: duckdb.DuckDBPyConnection, output_dir: Path, municipali
         JOIN agenda_items a ON m.item_id = a.item_id
         JOIN meetings mt ON m.meeting_id = mt.meeting_id
         WHERE mt.municipality = ?
-        ORDER BY mt.meeting_date DESC, mt.meeting_id, a.agenda_item_number, m.motion_id
+        ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(a.agenda_item_number),
+                 m.motion_position, natural_key(m.motion_number), m.motion_id
         LIMIT 100
         """,
         [municipality],
@@ -685,7 +689,8 @@ def export_tags(
             JOIN meetings mt ON m.meeting_id = mt.meeting_id
             WHERE m.motion_id IN ({placeholders})
               AND mt.municipality = ?
-            ORDER BY mt.meeting_date DESC, ai.agenda_item_number, m.motion_id
+            ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(ai.agenda_item_number),
+                     m.motion_position, natural_key(m.motion_number), m.motion_id
             """,
             motion_ids + [municipality],
         ).fetchall()
@@ -789,7 +794,8 @@ def export_committees(
             JOIN agenda_items ai ON m.item_id = ai.item_id
             JOIN meetings mt ON m.meeting_id = mt.meeting_id
             WHERE mt.meeting_name = ? AND mt.municipality = ?
-            ORDER BY mt.meeting_date DESC, ai.agenda_item_number, m.motion_id
+            ORDER BY mt.meeting_date DESC, mt.meeting_id, natural_key(ai.agenda_item_number),
+                     m.motion_position, natural_key(m.motion_number), m.motion_id
             """,
             [committee, municipality],
         ).fetchall()
@@ -949,6 +955,7 @@ def main() -> None:
     terms = load_terms(args.municipality)
     resolver = CouncillorResolver(councillors, terms)
     con = duckdb.connect(str(db_path), read_only=True)
+    prepare_export_connection(con)
 
     enrichments = _load_enrichments(con)
     enriched_count = len(enrichments)

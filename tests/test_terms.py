@@ -6,6 +6,7 @@ import duckdb
 import pytest
 
 from ottawa_city_scraper import export_web_data
+from ottawa_city_scraper.db.connection import prepare_export_connection
 from ottawa_city_scraper.db.schema import create_tables
 from ottawa_city_scraper.db.upsert import _insert_motion, seed_councillors
 from ottawa_city_scraper.terms import (
@@ -117,6 +118,7 @@ def two_term_db():
     """Meetings in both terms where "J. Smith" is a different person each time."""
     con = duckdb.connect(":memory:")
     create_tables(con)
+    prepare_export_connection(con)
     for meeting_id, date, voter in [("m-old", "2024-05-01", "J. Smith"), ("m-new", "2027-05-01", "J. Smith")]:
         con.execute(
             "INSERT INTO meetings (meeting_id, municipality, meeting_date, meeting_name, source_url) VALUES (?, 'ottawa', ?, 'City Council', '')",

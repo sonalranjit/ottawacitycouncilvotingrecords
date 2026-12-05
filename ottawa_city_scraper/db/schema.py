@@ -90,6 +90,9 @@ def create_tables(con: duckdb.DuckDBPyConnection) -> None:
     # One row per motion; motion_id is a deterministic hash of (item_id, motion_number, motion_text)
     # vote_kind: 'recorded' (roll-call vote), 'dissent' (votes reconstructed from
     # "Carried with dissent" prose), or 'none' (voice vote, no individual votes)
+    # motion_position: 0-based order of the motion within its agenda item in the
+    # minutes. Most motions have no motion_number, so this is the only record of
+    # their order. NULL for rows scraped before the column existed.
     con.execute("""
         CREATE TABLE IF NOT EXISTS motions (
             motion_id           VARCHAR PRIMARY KEY,
@@ -102,7 +105,8 @@ def create_tables(con: duckdb.DuckDBPyConnection) -> None:
             motion_result       VARCHAR,
             for_count           INTEGER,
             against_count       INTEGER,
-            vote_kind           VARCHAR
+            vote_kind           VARCHAR,
+            motion_position     INTEGER
         )
     """)
 
@@ -175,3 +179,8 @@ def migrate_schema(con: duckdb.DuckDBPyConnection) -> None:
             THEN 'recorded' ELSE 'none' END
         WHERE vote_kind IS NULL
     """)
+
+    # Left NULL on existing rows: the order isn't recoverable from the database.
+    # A re-scrape (cli.py --rescrape) fills it in; until then exports fall back
+    # to motion_number, then motion_id.
+    con.execute("ALTER TABLE motions ADD COLUMN IF NOT EXISTS motion_position INTEGER")

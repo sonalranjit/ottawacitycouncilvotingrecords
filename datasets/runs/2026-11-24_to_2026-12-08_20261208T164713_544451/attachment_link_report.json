@@ -1,0 +1,673 @@
+{
+  "run_at": "2026-12-08T16:49:41.882311",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 54,
+    "repaired": 6,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "628aae94-b5d4-4299-9011-d1bf11fa89ae",
+    "f8a7985c-3066-4123-9423-6811f62aed5f",
+    "8db2fe62-0842-4f29-86b4-e69d0353e2db",
+    "175da140-0221-4d02-ac0d-2b716146b749",
+    "24351152-fdb8-4650-b7ea-eab8b34f2942",
+    "f3c4b438-4691-48f5-8cb3-633a7fd1405a"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "628aae94-b5d4-4299-9011-d1bf11fa89ae",
+      "meeting_name": "Audit Committee",
+      "meeting_date": "2025-11-04",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=628aae94-b5d4-4299-9011-d1bf11fa89ae&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=278317",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=308952"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=278318",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=308953"
+          },
+          {
+            "attachment_title": "Report - OAG Follow-up Audit Lansdowne 2.0 Sprint 1.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=278319",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=308954"
+          }
+        ],
+        "removed": [
+          {
+            "attachment_title": "Document 1 - OAG Follow-up Audit Lansdowne 2.0 Sprint 1.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=278320"
+          }
+        ],
+        "added": [
+          {
+            "attachment_title": "Document 1 English - OAG Follow-up Audit Lansdowne 2.0 Sprint 1 EN-AODA.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=308955"
+          },
+          {
+            "attachment_title": "Document 1 French - OAG Follow-up Audit Lansdowne 2.0 Sprint 1 FR-AODA.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=308956"
+          }
+        ]
+      },
+      "before": {
+        "agenda_items": 5,
+        "motions": 3,
+        "votes": 0,
+        "attachments": 4
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 5,
+        "motions": 3,
+        "votes": 0,
+        "attachments": 5
+      }
+    },
+    {
+      "meeting_id": "f8a7985c-3066-4123-9423-6811f62aed5f",
+      "meeting_name": "Community Services Committee",
+      "meeting_date": "2025-10-28",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=f8a7985c-3066-4123-9423-6811f62aed5f&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Document 1 (EN) - Community Partnership Minor Capital 2024.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274851",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318829"
+          },
+          {
+            "attachment_title": "Document 1 (EN) - Older Adult Plan 2025-2030.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274834",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318812"
+          },
+          {
+            "attachment_title": "Document 1 (EN) - Recreation Renewable Funding Program Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274846",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318824"
+          },
+          {
+            "attachment_title": "Document 1 (FR) - Community Partnership Minor Capital 2024.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274852",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318830"
+          },
+          {
+            "attachment_title": "Document 1 (FR) - Older Adult Plan 2025-2030.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274835",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318813"
+          },
+          {
+            "attachment_title": "Document 1 (FR) - Recreation Renewable Funding Program Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274847",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318825"
+          },
+          {
+            "attachment_title": "Document 2 (EN) - Community Partnership Major Capital 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274853",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318831"
+          },
+          {
+            "attachment_title": "Document 2 (EN) - Facility Access Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274848",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318826"
+          },
+          {
+            "attachment_title": "Document 2 (EN) - Policy Statement - Older Adult Plan Fund.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274836",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318814"
+          },
+          {
+            "attachment_title": "Document 2 (FR) - Community Partnership Major Capital 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274854",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318832"
+          },
+          {
+            "attachment_title": "Document 2 (FR) - Facility Access Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274849",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318827"
+          },
+          {
+            "attachment_title": "Document 2 (FR) - Policy Statement - Older Adult Plan Fund.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274837",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318815"
+          },
+          {
+            "attachment_title": "Document 3 (EN) - Projects Previously Approved in Principle.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274855",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318833"
+          },
+          {
+            "attachment_title": "Document 3 (FR) - Projects Previously Approved in Principle.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274856",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318834"
+          },
+          {
+            "attachment_title": "EN Report - Older Adult Plan 2025-2030.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274832",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318810"
+          },
+          {
+            "attachment_title": "English CSC Minutes 18_2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274830",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318808"
+          },
+          {
+            "attachment_title": "English IPD - Community-Led Greening Initiatives and Gardening Program.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274841",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318819"
+          },
+          {
+            "attachment_title": "English IPD - Sports Field and Grass Maintenance.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274839",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318817"
+          },
+          {
+            "attachment_title": "FR Report - Older Adult Plan 2025-2030.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274833",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318811"
+          },
+          {
+            "attachment_title": "French CSC Minutes 18_2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274831",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318809"
+          },
+          {
+            "attachment_title": "French IPD - Community-Led Greening Initiatives and Gardening Program.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274842",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318820"
+          },
+          {
+            "attachment_title": "French IPD - Sports Field and Grass Maintenance.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274840",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318818"
+          },
+          {
+            "attachment_title": "Inquiry Response CSC-2025-05 - Food Security.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274838",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318816"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274843",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318821"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274844",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318822"
+          },
+          {
+            "attachment_title": "Report - Community Partnership Capital Programs 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274850",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318828"
+          },
+          {
+            "attachment_title": "Report - Integrated Transition to Housing Strategy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274857",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318835"
+          },
+          {
+            "attachment_title": "Report - Recreation Renewable Funding.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=274845",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318823"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 20,
+        "motions": 5,
+        "votes": 0,
+        "attachments": 28
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 20,
+        "motions": 5,
+        "votes": 0,
+        "attachments": 28
+      }
+    },
+    {
+      "meeting_id": "8db2fe62-0842-4f29-86b4-e69d0353e2db",
+      "meeting_name": "Emergency Preparedness and Protective Services Committee",
+      "meeting_date": "2025-10-16",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=8db2fe62-0842-4f29-86b4-e69d0353e2db&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "3.1 - EPPSC Draft Minutes 18 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323658",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330471"
+          },
+          {
+            "attachment_title": "3.1 - EPPSC Draft Minutes 18 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323659",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330472"
+          },
+          {
+            "attachment_title": "3.2 - EPPSC-PWIC Minutes 1_2025 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323660",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330473"
+          },
+          {
+            "attachment_title": "3.2 - EPPSC-PWIC Minutes 1_2025 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323661",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330474"
+          },
+          {
+            "attachment_title": "4.1 - EPPSC 2025-02 Problematic Properties Inquiry - Plante.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323647",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330460"
+          },
+          {
+            "attachment_title": "4.2 - OCC Inquiry 2025-10 Troster - Security Procedures at City Hall.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323648",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330461"
+          },
+          {
+            "attachment_title": "4.3 - OCC Inquiry 2025-14 Bradley-Review of Driving School Operating Restrictions Within City Limits.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323649",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330462"
+          },
+          {
+            "attachment_title": "5.1 - ACS2025-EPS-PSS-0002 - 911 Annual Report 2024 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323650",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330463"
+          },
+          {
+            "attachment_title": "5.1 - ACS2025-EPS-PSS-0002 - 911 Annual Report 2024 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323651",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330464"
+          },
+          {
+            "attachment_title": "5.2 - ACS2025-EPS-PPD-0004 - Landscaper Regulatory Review (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323652",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330465"
+          },
+          {
+            "attachment_title": "5.2 - ACS2025-EPS-PPD-0004 - Landscaper Regulatory Review (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323653",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330466"
+          },
+          {
+            "attachment_title": "5.2 - Doc 1 - LLR Hardscapers License Schedule 36 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323654",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330467"
+          },
+          {
+            "attachment_title": "5.2 - Doc 1 - LLR Hardscapers License Schedule 36 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323655",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330468"
+          },
+          {
+            "attachment_title": "6.1 - ACS2025-OCC-CCS-0110 - Doc 1 - Mots and DTS.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323663",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330476"
+          },
+          {
+            "attachment_title": "6.1 - ACS2025-OCC-CCS-0110 - EPPSC 16 Oct 25 Status Update.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323662",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330475"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323656",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330469"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=323657",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=330470"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 23,
+        "motions": 10,
+        "votes": 0,
+        "attachments": 17
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 23,
+        "motions": 10,
+        "votes": 0,
+        "attachments": 17
+      }
+    },
+    {
+      "meeting_id": "175da140-0221-4d02-ac0d-2b716146b749",
+      "meeting_name": "Ottawa Investment Board",
+      "meeting_date": "2025-10-14",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=175da140-0221-4d02-ac0d-2b716146b749&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "English OIB Minutes - July 30, 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296574",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332859"
+          },
+          {
+            "attachment_title": "French OIB Minutes - July 30, 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296575",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332860"
+          },
+          {
+            "attachment_title": "Public Notice English AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296572",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332857"
+          },
+          {
+            "attachment_title": "Public Notice French AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296573",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332858"
+          }
+        ],
+        "removed": [
+          {
+            "attachment_title": "Document 1 \u2013 Investment Plan, City of Ottawa Funds, October 14, 2025\u200b.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296577"
+          },
+          {
+            "attachment_title": "Report - Investment Plan.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=296576"
+          }
+        ],
+        "added": [
+          {
+            "attachment_title": "Report - Investment Plan REV.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332861"
+          },
+          {
+            "attachment_title": "\u200b\u200bDocument 1 \u2013 Investment Plan, City of Ottawa Funds, October 14, 2025 REV\u200b.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=332862"
+          }
+        ]
+      },
+      "before": {
+        "agenda_items": 13,
+        "motions": 4,
+        "votes": 0,
+        "attachments": 6
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 13,
+        "motions": 4,
+        "votes": 0,
+        "attachments": 6
+      }
+    },
+    {
+      "meeting_id": "24351152-fdb8-4650-b7ea-eab8b34f2942",
+      "meeting_name": "Audit Committee",
+      "meeting_date": "2025-09-12",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=24351152-fdb8-4650-b7ea-eab8b34f2942&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Document 1 English - Audit of Development Application Review (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277975",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318273"
+          },
+          {
+            "attachment_title": "Document 1 English - Follow-Up Report Audit of Enterprise Risk (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277980",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318278"
+          },
+          {
+            "attachment_title": "Document 1 English - Semi-Annual Report on Follow-up Procedures (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277972",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318270"
+          },
+          {
+            "attachment_title": "Document 1 French - Audit of Development Application Review (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277976",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318274"
+          },
+          {
+            "attachment_title": "Document 1 French - Follow-Up Report Audit of Enterprise Risk (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277981",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318279"
+          },
+          {
+            "attachment_title": "Document 1 French - Semi-Annual Report on Follow-up Procedures (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277973",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318271"
+          },
+          {
+            "attachment_title": "Document 2 English - Audit of Development Application Review - Highlights (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277977",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318275"
+          },
+          {
+            "attachment_title": "Document 2 French - Audit of Development Application Review - Highlights (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277978",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318276"
+          },
+          {
+            "attachment_title": "English AC Draft Minutes 12.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277967",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318265"
+          },
+          {
+            "attachment_title": "English Document 1 - OPS Audit of Staffing.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277963",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318261"
+          },
+          {
+            "attachment_title": "English IPD - Memo - OPS Audit of Staffing.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277961",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318259"
+          },
+          {
+            "attachment_title": "French AC Draft Minutes 12.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277968",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318266"
+          },
+          {
+            "attachment_title": "French Document 1 - OPS Audit of Staffing.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277964",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318262"
+          },
+          {
+            "attachment_title": "French IPD - Memo - OPS Audit of Staffing.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277962",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318260"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277965",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318263"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277966",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318264"
+          },
+          {
+            "attachment_title": "Report  - Audit of Development Application Review.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277974",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318272"
+          },
+          {
+            "attachment_title": "Report  - Follow-up Report - Audit of ERM.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277979",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318277"
+          },
+          {
+            "attachment_title": "Report - Follow-up Report - Cybersecurity Audit.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277970",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318268"
+          },
+          {
+            "attachment_title": "Report - Follow-up Report - Cybersecurity Investigation.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277969",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318267"
+          },
+          {
+            "attachment_title": "Report - Semi-Annual Report on Follow-Up Procedures.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=277971",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=318269"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 18,
+        "motions": 8,
+        "votes": 0,
+        "attachments": 21
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 18,
+        "motions": 8,
+        "votes": 0,
+        "attachments": 21
+      }
+    },
+    {
+      "meeting_id": "f3c4b438-4691-48f5-8cb3-633a7fd1405a",
+      "meeting_name": "Agriculture and Rural Affairs Committee",
+      "meeting_date": "2025-09-04",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=f3c4b438-4691-48f5-8cb3-633a7fd1405a&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "4.1 - ACS2025-PDB-PS-0051- Zoning By-law Amendment - 2164 Old Prescott.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288211",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307814"
+          },
+          {
+            "attachment_title": "4.2 - ACS2025-PDB-PSX-0059 - Zoning By-law Amendment  5581 Doctor Leach Drive_.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288220",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307823"
+          },
+          {
+            "attachment_title": "4.3 - ACS2025-PDB-PSX-0030 - Zoning By-law Amendment 6158 Rideau Valley.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288219",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307822"
+          },
+          {
+            "attachment_title": "4.4 - ACS2025-PDB-PS-0061 - RCBGP Report September 4 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288208",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307811"
+          },
+          {
+            "attachment_title": "4.4 - Doc 1 - RCBGP Report September 4 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288209",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307812"
+          },
+          {
+            "attachment_title": "5.1 - ACS2025-PWD-ARAC-0001 - EN Report - Traffic Signal and AWSC Warrant review.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288213",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307816"
+          },
+          {
+            "attachment_title": "5.1 - ACS2025-PWD-ARAC-0001 - FR Report - Traffic Signal and AWSC Warrant review.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288214",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307817"
+          },
+          {
+            "attachment_title": "6.1 - ACS2025-SI-CCR-0005 - Rural Environmental Land Acquisition.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288212",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307815"
+          },
+          {
+            "attachment_title": "7.1 - ACS2025-IWS-WL-0014 - McKinnons Creek Municipal Drain meeting to consider (Ward 19).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288221",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307824"
+          },
+          {
+            "attachment_title": "7.1 - Document 3 - By-law_McKinnons Creek_MD.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288222",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307825"
+          },
+          {
+            "attachment_title": "7.2 - ACS2025-IWS-WL-0016 - McIntyre-Scobie MD.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288210",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307813"
+          },
+          {
+            "attachment_title": "9.1 - ACS2025-PDB-PS-0054 (EN) - Q3 2025 \u2013 New Zoning By-law Status Update.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288215",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307818"
+          },
+          {
+            "attachment_title": "9.1 - ACS2025-PDB-PS-0054 (FR) - Q3 2025 - New Zoning By-law Status Update.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288216",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307819"
+          },
+          {
+            "attachment_title": "9.1 - Document 2 (EN) - As-We-Heard-It Reports - Draft 2.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288217",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307820"
+          },
+          {
+            "attachment_title": "9.1 - Document 2 (FR) - Tel qu\u2019entendu - la deuxi\u00e8me version du nouveau R\u00e8glement de zonage.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288218",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307821"
+          },
+          {
+            "attachment_title": "ARAC Final Minutes 26 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288223",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307826"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288206",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307809"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=288207",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307810"
+          }
+        ],
+        "removed": [],
+        "added": [
+          {
+            "attachment_title": "ARAC Final Minutes 26 (FR).pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=307827"
+          }
+        ]
+      },
+      "before": {
+        "agenda_items": 25,
+        "motions": 11,
+        "votes": 0,
+        "attachments": 18
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 25,
+        "motions": 11,
+        "votes": 0,
+        "attachments": 19
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

@@ -1,0 +1,106 @@
+{
+  "run_at": "2026-12-08T21:15:10.641216",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "2da1024f-8e6d-4689-b0ce-ec85eca31fa8"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "2da1024f-8e6d-4689-b0ce-ec85eca31fa8",
+      "meeting_name": "Emergency Preparedness and Protective Services Committee",
+      "meeting_date": "2025-04-17",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=2da1024f-8e6d-4689-b0ce-ec85eca31fa8&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Draft EPPSC Minutes 16 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264902",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329980"
+          },
+          {
+            "attachment_title": "Draft EPPSC Minutes 16 (FR) .pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264903",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329981"
+          },
+          {
+            "attachment_title": "English Document 1 - OFS 2024 Annual Report Data.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264900",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329978"
+          },
+          {
+            "attachment_title": "French Document 1 - OFS 2024 Annual Report Data.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264901",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329979"
+          },
+          {
+            "attachment_title": "IPD - Use of Delegated Authority in 2024 by the Emergency and Protective Services Department (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264894",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329972"
+          },
+          {
+            "attachment_title": "IPD - Use of Delegated Authority in 2024 by the Emergency and Protective Services Department (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264895",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329973"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264892",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329970"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264893",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329971"
+          },
+          {
+            "attachment_title": "Report - 2024 OFS Annual Report (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264898",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329976"
+          },
+          {
+            "attachment_title": "Report - 2024 OFS Annual Report (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264899",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329977"
+          },
+          {
+            "attachment_title": "Report - 2024 PSS Annual Report Final (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264896",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329974"
+          },
+          {
+            "attachment_title": "Report - 2024 PSS Annual Report Final (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=264897",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329975"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 14,
+        "motions": 3,
+        "votes": 0,
+        "attachments": 12
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 14,
+        "motions": 3,
+        "votes": 0,
+        "attachments": 12
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

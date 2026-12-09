@@ -1,0 +1,131 @@
+{
+  "run_at": "2026-12-09T23:58:42.956802",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "7ea54068-c1d9-4972-8cee-1172d1031ad9"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "7ea54068-c1d9-4972-8cee-1172d1031ad9",
+      "meeting_name": "Ottawa Public Library Board",
+      "meeting_date": "2026-11-10",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=7ea54068-c1d9-4972-8cee-1172d1031ad9&Agenda=PostMinutes&lang=English",
+      "reason": "calendar links changed",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Appendix A - 2026 Q3 Operating Financial Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340215",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343790"
+          },
+          {
+            "attachment_title": "Appendix B - 2026 Q3 External Funds Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340216",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343791"
+          },
+          {
+            "attachment_title": "Appendix C - 2026 Q3 Trust Funds Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340217",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343792"
+          },
+          {
+            "attachment_title": "Appendix D - 2026 Q3 Library Board Operating Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340218",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343793"
+          },
+          {
+            "attachment_title": "Appendix E - 2026 Q3 Capital Status Report Ottawa Public Library.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340219",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343794"
+          },
+          {
+            "attachment_title": "Appendix F - 2026 Q3 Year-End Forecast Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340220",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343795"
+          },
+          {
+            "attachment_title": "Avis - Renseignements concernant la r\u00e9union.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340207",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343782"
+          },
+          {
+            "attachment_title": "Document 1 - Financial Framework.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340213",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343788"
+          },
+          {
+            "attachment_title": "Document 1 - Neighbourhood Services Prioritization List - Previously Approved Weighting.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340209",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343784"
+          },
+          {
+            "attachment_title": "Document 2 Neighbourhood Services Prioritization List - Recommended Weighting.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340210",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343785"
+          },
+          {
+            "attachment_title": "Document 3 - Mobile Framework (revised).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340211",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343786"
+          },
+          {
+            "attachment_title": "Draft Minutes 35 - EN.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340222",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343797"
+          },
+          {
+            "attachment_title": "Mobile Framework Implementation - Neighbourhood Prioritization List.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340208",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343783"
+          },
+          {
+            "attachment_title": "Notices - Meeting Information.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340206",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343781"
+          },
+          {
+            "attachment_title": "Ottawa Public Library - Financial Framework.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340212",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343787"
+          },
+          {
+            "attachment_title": "Sunnyside Branch Lifecycle Renewal and Service Continuity.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340221",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343796"
+          },
+          {
+            "attachment_title": "Third Quarter 2026 Financial Status Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=340214",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343789"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 22,
+        "motions": 0,
+        "votes": 0,
+        "attachments": 17
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 22,
+        "motions": 0,
+        "votes": 0,
+        "attachments": 17
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

@@ -1,0 +1,373 @@
+{
+  "run_at": "2026-12-11T01:46:32.352782",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 58,
+    "repaired": 2,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "cdc224b8-65f1-4452-8692-c143c6dcee00",
+    "a7e3008d-4a70-4fbd-b8a9-3f4603e0eb80"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "cdc224b8-65f1-4452-8692-c143c6dcee00",
+      "meeting_name": "City Council",
+      "meeting_date": "2026-11-25",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=cdc224b8-65f1-4452-8692-c143c6dcee00&Agenda=PostMinutes&lang=English",
+      "reason": "calendar links changed",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "2026-2030 Council Governance Review report - EN.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343377",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343918"
+          },
+          {
+            "attachment_title": "2026-2030 Council Governance Review report - FR.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343378",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343919"
+          },
+          {
+            "attachment_title": "Doc 1_Summary_ACS2026-PDB-PSX-0076 - Zoning By-Law Amendment 1740_1754_1760 St Laurent Blvd_700 Mountaineer (1).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343404",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343945"
+          },
+          {
+            "attachment_title": "Doc 2_Summary_ACS2026-PDB-PS-0071 - Lifting of Part Lot Control \u2013 230 Smyth Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343405",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343946"
+          },
+          {
+            "attachment_title": "Doc 3_Summary_ACS2026-PDB-PSX-0074 - Zoning By-law Amendment \u2013 1345 Baseline Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343406",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343947"
+          },
+          {
+            "attachment_title": "Doc 4_Summary_ACS2026-PDB-PSX-0003 - Temporary Zoning By-law Amendment \u2013 3971 Greenbank Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343407",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343948"
+          },
+          {
+            "attachment_title": "Doc 5_Summary_ACS2026-PDB-PSX-0033 - Zoning By-Law Amendment \u2013 3400 and 3428 Woodroffe Avenue.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343408",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343949"
+          },
+          {
+            "attachment_title": "Doc 6_Summary_ACS2026-PDB-PSX-0045 - Zoning By-law Amendment \u2013 475 Terry Fox Drive.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343409",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343950"
+          },
+          {
+            "attachment_title": "Doc 7_Summary_ACS2026-PDB-PS-0072 -Ontario Land Tribunal Settlement -OPA and ZBLA - 2175 Prince of Wales Drive.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343410",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343951"
+          },
+          {
+            "attachment_title": "Document 1 \u2013 Mayor",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343379",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343920"
+          },
+          {
+            "attachment_title": "Document 10  Update on the City of Ottawa",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343392",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343933"
+          },
+          {
+            "attachment_title": "Document 11  Revised Ottawa Investment Board Terms of Reference.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343393",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343934"
+          },
+          {
+            "attachment_title": "Document 12 (Revised) - Draft revised Auditor General By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343395",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343936"
+          },
+          {
+            "attachment_title": "Document 12 - Draft revised Auditor General By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343394",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343935"
+          },
+          {
+            "attachment_title": "Document 13 - Draft revised City Manager By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343396",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343937"
+          },
+          {
+            "attachment_title": "Document 14 - Recommended amendments to the Delegation of Authority By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343397",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343938"
+          },
+          {
+            "attachment_title": "Document 15 (Revised) - Recommended amendments to the Procedure By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343399",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343940"
+          },
+          {
+            "attachment_title": "Document 15 - Recommended amendments to the Procedure By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343398",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343939"
+          },
+          {
+            "attachment_title": "Document 16 - Summary of recommended amendments to the Appointment Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343400",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343941"
+          },
+          {
+            "attachment_title": "Document 17 - Recommended amendments to the Council Expense Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343401",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343942"
+          },
+          {
+            "attachment_title": "Document 18 - Recommended amendments to the Council-Staff Relations Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343402",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343943"
+          },
+          {
+            "attachment_title": "Document 2  Recommended Ward- and position-specific appointments.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343380",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343921"
+          },
+          {
+            "attachment_title": "Document 2 (Revised) - Recommended Ward- and position-specific appointments.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343381",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343922"
+          },
+          {
+            "attachment_title": "Document 3 - Current and proposed Community Safety and Well-Being Advisory Committee membership.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343382",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343923"
+          },
+          {
+            "attachment_title": "Document 4 - Revised Terms of Reference for the Planning Advisory Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343383",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343924"
+          },
+          {
+            "attachment_title": "Document 5 (Revised) - Closed outstanding Inquiries from the 2022-2026 Term of Council.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343385",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343926"
+          },
+          {
+            "attachment_title": "Document 5 - Closed outstanding Inquiries from the 2022-2026 Term of Council.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343384",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343925"
+          },
+          {
+            "attachment_title": "Document 6 (EN) - 2026 Annual Report of the Integrity Commissioner.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343386",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343927"
+          },
+          {
+            "attachment_title": "Document 6 (FR) - Rapport annuel de la commissaire \u00e0 l",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343387",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343928"
+          },
+          {
+            "attachment_title": "Document 7 - Preliminary list of City policies affected by Bill 9.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343388",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343929"
+          },
+          {
+            "attachment_title": "Document 8 (Revised) - Recommended amendments to the Ethical Framework for Members",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343390",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343931"
+          },
+          {
+            "attachment_title": "Document 8 - Recommended amendments to the Ethical Framework for Members",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343389",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343930"
+          },
+          {
+            "attachment_title": "Document 9 - Recommended amendments to the Lobbyist Registry By-law.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343391",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343932"
+          },
+          {
+            "attachment_title": "OCC Draft Minutes 88 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343411",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343952"
+          },
+          {
+            "attachment_title": "OCC Draft Minutes 88 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343412",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343953"
+          },
+          {
+            "attachment_title": "Report - Summary of Submissions - Planning Matters approved November 12, 2026.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343403",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343944"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 29,
+        "motions": 47,
+        "votes": 147,
+        "attachments": 36
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 29,
+        "motions": 47,
+        "votes": 147,
+        "attachments": 36
+      }
+    },
+    {
+      "meeting_id": "a7e3008d-4a70-4fbd-b8a9-3f4603e0eb80",
+      "meeting_name": "Finance and Corporate Services Committee",
+      "meeting_date": "2024-07-02",
+      "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=a7e3008d-4a70-4fbd-b8a9-3f4603e0eb80&Agenda=PostMinutes&lang=English",
+      "reason": "never verified",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "6.2 - TMSI Report to Council - AC1.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257589",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329216"
+          },
+          {
+            "attachment_title": "Acquisition of 1754 St. Joseph Blvd_June 19 final (2).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257586",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329213"
+          },
+          {
+            "attachment_title": "Document 1 - Economic Development Update \u2013 Q1 2024-AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257569",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329196"
+          },
+          {
+            "attachment_title": "Document 1 - FCSC Motions and Directions Log - 19 June.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257584",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329211"
+          },
+          {
+            "attachment_title": "Document 1 - Legislative Context - AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257578",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329205"
+          },
+          {
+            "attachment_title": "Document 1 - Memo to Council - Voluntary Contributions from Developers.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257571",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329198"
+          },
+          {
+            "attachment_title": "Document 2 - Municipal scan results.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257572",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329199"
+          },
+          {
+            "attachment_title": "Document 2 - Research and Benchmarking - AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257579",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329206"
+          },
+          {
+            "attachment_title": "Document 3 - Current Tax Status of Existing Affordable Housing - AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257580",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329207"
+          },
+          {
+            "attachment_title": "Document 3 - Public consultation results - What we heard.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257573",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329200"
+          },
+          {
+            "attachment_title": "Document 4 - DRAFT Municipal Housing Facilities By-Law 2024-XX - AODA.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257581",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329208"
+          },
+          {
+            "attachment_title": "Document 4 - Option 1 - Proposed amendments to the Donations to the City for Community Benefit Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257574",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329201"
+          },
+          {
+            "attachment_title": "Document 5 - Option 1 - Draft Donation Procedures for Members of Council.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257575",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329202"
+          },
+          {
+            "attachment_title": "Document 6 - Option 2 - Proposed Amendments to the Donations to the City for Community Benefit Policy.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257576",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329203"
+          },
+          {
+            "attachment_title": "FCSC Draft Final Minutes 15 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257587",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329214"
+          },
+          {
+            "attachment_title": "FCSC Draft Final Minutes 15 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257588",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329215"
+          },
+          {
+            "attachment_title": "IPD - Economic Development Quarterly Update Q1 2024.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257568",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329195"
+          },
+          {
+            "attachment_title": "Jeanne d",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257585",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329212"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257566",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329193"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257567",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329194"
+          },
+          {
+            "attachment_title": "Report - Affordable Housing Qualification and Property Tax Relief.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257577",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329204"
+          },
+          {
+            "attachment_title": "Report - Policy Framework for Voluntary Donations for Community Benefits - Information and Options_.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257570",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329197"
+          },
+          {
+            "attachment_title": "Report - Status Update - Motions and Inquiries.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257583",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329210"
+          },
+          {
+            "attachment_title": "Report_Direction for New Aquatic Sports Centre - Accessible_20-JUN-2024.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=257582",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=329209"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 25,
+        "motions": 14,
+        "votes": 33,
+        "attachments": 24
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 25,
+        "motions": 14,
+        "votes": 33,
+        "attachments": 24
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

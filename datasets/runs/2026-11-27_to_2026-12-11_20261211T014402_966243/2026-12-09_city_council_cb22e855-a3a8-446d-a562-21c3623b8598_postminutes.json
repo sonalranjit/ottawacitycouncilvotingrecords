@@ -1,0 +1,808 @@
+{
+  "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=cb22e855-a3a8-446d-a562-21c3623b8598&Agenda=PostMinutes&lang=English",
+  "source": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=cb22e855-a3a8-446d-a562-21c3623b8598&Agenda=PostMinutes&lang=English",
+  "base_url": "https://pub-ottawa.escribemeetings.com",
+  "title": "City Council - December 09, 2026",
+  "meeting_number": 2,
+  "meeting_date": "2026-12-09",
+  "meeting_start_time": "10:00",
+  "meeting_location": "Andrew S. Haydon Hall, 110 Laurier Avenue West, and by electronic participation",
+  "present_attendees": [
+    "Mark Sutcliffe",
+    "Matt Luloff",
+    "Laura Dudas",
+    "David Hill",
+    "Cathy Curry",
+    "Clarke Kelly",
+    "Chelsea Walton",
+    "Theresa Kavanagh",
+    "Laine Johnson",
+    "Sean Devine",
+    "Jessica Bradley",
+    "Tim Tierney",
+    "St\u00e9phanie Plante",
+    "Rawlson King",
+    "Ariel Troster",
+    "Joanne Chianello",
+    "Riley Brockington",
+    "Shawn Menard",
+    "Marty Carr",
+    "Catherine Kitts",
+    "Isabelle Skalski",
+    "David Brown",
+    "Steve Desroches",
+    "Erin Coffin",
+    "Wilson Lo"
+  ],
+  "absent_attendees": [],
+  "agenda_items": {
+    "total_agenda_items": 20,
+    "agenda_items": [
+      {
+        "agenda_item_number": "1.",
+        "title": "Call to order and moment of reflection",
+        "attachments": [],
+        "description": "",
+        "minutes": "The Council of the City of Ottawa met at Andrew S. Haydon Hall, 110 Laurier Avenue West, Ottawa, on Wednesday, December 9, 2026, beginning at 10:00 a.m. The Mayor, Mark Sutcliffe, presided over the meeting from Council Chambers with some Members attending in person and the remaining Members participating remotely by Zoom.\nMayor Sutcliffe led Council in a moment of reflection.\u00a0",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "2.",
+        "title": "Public notices and meeting information",
+        "attachments": [],
+        "description": "Notices and meeting information are attached to the agenda and minutes, including: availability of simultaneous interpretation and accessibility accommodations; in camera meeting procedures; information items not subject to discussion; personal information disclaimer for correspondents; notices regarding minutes; and remote participation details.\nAccessible formats and communication supports are available, upon request.",
+        "minutes": "This draft Minutes document contains a summary of the disposition of items and actions taken at the meeting. \u00a0This document does not include all of the text that will be included in the final Minutes, such as the record of written submissions. Recorded votes and dissents contained in this draft Minutes document are draft until the Minutes of the meeting are confirmed by Council. \u00a0The final draft Minutes will be published with the agenda for the next regular Council meeting and, once confirmed, will replace this document.",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "3.",
+        "title": "National Anthem",
+        "attachments": [],
+        "description": "Councillor D. Hill",
+        "minutes": "The National Anthem was performed by the Ottawa Christian School.",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "4.",
+        "title": "Roll Call",
+        "attachments": [],
+        "description": "",
+        "minutes": "All Members of Council were present.",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "5.",
+        "title": "Confirmation of Minutes",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "5.1",
+            "title": "Minutes 01 of the City Council meeting of November 25, 2026",
+            "attachments": [
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343898",
+                "attachment_title": "OCC Draft Minutes 01 (EN).pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343899",
+                "attachment_title": "OCC Draft Minutes 01 (FR).pdf"
+              }
+            ],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "5.2",
+            "title": "Confidential Minutes 01 of the City Council meeting of November 25, 2026",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "6.",
+        "title": "Declarations of Interest Including Those Originally Arising from Prior Meetings",
+        "attachments": [],
+        "description": "",
+        "minutes": "No Declarations of Interest were filed.\u00a0",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "7.",
+        "title": "Regrets",
+        "attachments": [],
+        "description": "No regrets were filed.\u00a0",
+        "minutes": "",
+        "motions": []
+      },
+      {
+        "agenda_item_number": "8.",
+        "title": "Motion to Introduce Reports",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [
+          {
+            "premotion_text": "",
+            "motion_number": "2026-02-01",
+            "motion_moved_by": "M. Luloff",
+            "motion_seconded_by": "S. Devine",
+            "motion_text": "That the reports from the Finance and Corporate Services Department entitled \u201cProposed 2027 Budget Directions, Timeline and Consultation Process\u201d and \u201cBy-law to Authorize a $300 Million Debenture Issue\u201d, Nominating Committee Report 1 and the report from the City Clerk entitled \u201cReopened Inquiries from the 2022-2026 Term of Council\u201d be received and considered.",
+            "motion_votes": {},
+            "dissent_voters": [],
+            "motion_result": "Carried",
+            "post_motion_text": ""
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "9.",
+        "title": "Finance and Corporate Services Department",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "9.1",
+            "title": "Proposed 2027 Budget Directions, Timeline and Consultation Process",
+            "attachments": [
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343904",
+                "attachment_title": "Proposed 2027 Budget Directions, Timeline and Consultations Process.pdf"
+              }
+            ],
+            "description": "File No. ACS2026-FCS-FSP-0012 - City-wide",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "Report Recommendation(s)\nThat Council approve the following:\nCarried as amended, with dissents from Councillors Kavanagh, Johnson, Devine, King, Troster and Chianello on recommendation 2 (b).",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried as amended",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-02",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "M. Carr",
+                "motion_text": "WHEREAS Ottawa residents are facing an affordability crisis; and\nWHEREAS reducing transit fares, particularly on monthly passes, can induce increased ridership; and\nWHEREAS if the cost of a monthly transit pass were to be reduced to $95 a month, that would represent a 30% reduction in the cost of a pass, would save a frequent rider more than $500 per year, and would make Ottawa the most affordable big city in Canada for monthly pass holders; and\nWHEREAS the federal government\u2019s decision to return employees to office may present an opportunity for the creation of a major employer pass program with the federal government and other employers.\nTHEREFORE BE IT RESOLVED that in the 2027 budget, staff be directed to propose the following transit affordability measures:\nBE IT FURTHER RESOLVED that staff be directed to engage with relevant management and labour counterparts at major employers, including the federal government and union leadership for municipal employees, to advance a major employer pass program; and\nBE IT FURTHER RESOLVED that staff be directed to review Para Transpo fleet and dispatch practices to reach residents more predictably, to better align Para Transpo with the O-Train to make connected trips easier, and to improve options for same day booking for Para Transpo riders.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-03",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "M. Carr",
+                "motion_text": "WHEREAS Ottawa residents are facing an affordability crisis; and\nWHEREAS in recognition of this crisis, Council approved a 15% increase in dedicated food security funding in the 2026 budget; and\nWHEREAS the Ottawa Food Bank is reporting an increase in reliance on the Food Bank, suggesting that food insecurity remains an acute problem for families within the overall context of an affordability crisis; and\nWHEREAS in some previous budgets, municipal funding for food security has not consistently followed increased funding needs in the community.\nTHEREFORE BE IT RESOLVED that staff be directed to consider a 10% increase in dedicated food security funding as part of the 2027 budget process; and\nBE IT FURTHER RESOLVED that, beginning in 2028, staff consider inflationary pressures when developing annual food security funding recommendations through the City's regular budget process.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-04",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "L. Dudas",
+                "motion_text": "WHEREAS Ottawa residents and businesses are facing an affordability crisis; and\nWHEREAS global economic disruption brought on by tariffs, conflict, and macroeconomic trends are putting increasing strain on our economy; and\nWHEREAS the municipality may be able to provide relief for those facing the most pressure through property tax deferral, and the feasibility of such measures should be explored.\nTHEREFORE BE IT RESOLVED that, subject to a feasibility review, staff be directed to develop an expanded property tax deferral program; and\nBE IT FURTHER RESOLVED that this program be designed to enable individuals who experience challenging life events such as a job loss or a death in their immediate family, as well as seniors undergoing downsizing, to defer one year of property taxes, interest free; and\nBE IT FURTHER RESOLVED that this program also consider new and small businesses, such that new businesses may defer property taxes interest-free in their first year of operation and existing small businesses may be eligible for one year of property tax deferral during periods of significant economic pressure; and\nBE IT FURTHER RESOLVED that staff be directed develop a mechanism to allow property owners to apply for the same benefit on behalf of eligible residential and commercial tenants, so long as the full benefit of the property tax deferral is provided to the tenants in the form of temporary rent relief mutually agreed to between the renter and property owner; and\nBE IT FURTHER RESOLVED that staff be directed to explore achieving this property tax deferral by setting the interest rate on overdue property taxes to 0% for a period of up to 1 year for eligible properties and by creating an enrollment stream for deferral; and\nBE IT FURTHER RESOLVED that staff\u2019s review consider specific program design details, including how often deferral may be exercised by a resident or business, what qualifying events would enable eligibility, and any other considerations for Council\u2019s consideration; and\nBE IT FURTHER RESOLVED that staff report back to Council on the findings and options through the 2027 property tax policy report.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-05",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "T. Kavanagh",
+                "motion_text": "WHEREAS Ottawa residents are facing an affordability crisis; and\nWHEREAS this crisis is felt most acutely by those who are unhoused and struggling with complex needs, such as addictions and mental health challenges; and\nWHEREAS the previous term of Council substantially increased funding to address housing affordability and homelessness, including a more than 250% increase in funding for affordable and supportive housing units, a doubling of the speed at which supportive housing was planned to be built, and a $400 million agreement with Build Canada Homes to build 3,000 new affordable and mixed-income homes in Ottawa, including a number of supportive units; and\nWHEREAS there are currently more than 650 supportive housing units and more than 3,100 affordable housing units in the City of Ottawa\u2019s pipeline that are fully or partially funded; and\nWHEREAS the federal government has recently announced its intention to end homelessness within a decade; and\nWHEREAS through the Council approved 10 Year Housing and Homelessness Plan Ottawa has an opportunity to continue to build on this momentum to more quickly and dramatically address homelessness by investing strongly in supportive housing.\nTHEREFORE BE IT RESOLVED that staff be directed to advance the creation of 650 new supportive housing units in the next five years within the approved funding strategy of the Housing Long Range Financial Plan; and\nBE IT FURTHER RESOLVED that this effort be advanced in collaboration with the federal and provincial governments to secure the necessary capital and ongoing operating funding, recognizing the importance of confirmed funding commitments to support long-term financial sustainability; and\nBE IT FURTHER RESOLVED that staff engage with Ottawa Community Housing to work with other supportive housing providers to identify and prioritize shovel-ready projects, leverage existing development pipelines and identify opportunities to accelerate delivery, subject to project readiness and available funding; and\nBE IT FURTHER RESOLVED that this effort be integrated into the City's broader affordable housing strategy, supporting the objective of delivering 10,000 new affordable homes by 2030 as compared to 2020.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-06",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "S. Menard",
+                "motion_text": "WHEREAS residents and businesses in Ottawa are facing an affordability crisis; and\nWHEREAS in response to this crisis, Council approved a temporary elimination of patio fees for summer 2026; and\nWHEREAS measures such as the elimination of patio fees helped contribute to a successful year in tourism, including hotel demand in July exceeding the previous record-setting levels seen in 2025 and a 3% increase in year-over-year hotel occupancy; and\nWHERAS the permanent elimination of patio fees will save small businesses and their customers roughly half a million dollars annually; and\nWHEREAS the permanent elimination of patio fees will help make future years even more successful, vibrant, and affordable for businesses and their customers.\nAND WHEREAS the majority of right of way patios and caf\u00e9 seating are within the ByWard Market and on Sparks Street;\nAND WHEREAS the ByWard Market District Authority and Sparks Street Mall Authority have been delegated the authority by Council to administer the Right of Way Patio by-law in these districts;\nTHEREFORE BE IT RESOLVED that, as part of the 2027 budget and moving forward, staff be directed to end the practice of collecting rental and per annum fees for patios, parkettes, and cafe seating areas; and\nAND BE IT FUTHER RESOLVED that staff be directed to develop a compensatory framework for the ByWard Market District Authority and the Sparks Street Mall Authority such that there is no loss of revenue in 2027 or in future years.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-07",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "D. Hill",
+                "motion_text": "WHEREAS Ottawa residents and businesses continue to experience significant affordability pressures; and\nWHEREAS transportation remains a major household expense, with Ontario families spending significant amounts each month on mobility and transportation-related costs; and\nWHEREAS residents who rely on licensed taxicabs benefit when the taxi industry remains financially viable and competitive; and\nWHEREAS Ottawa taxi plate holders and drivers continue to face financial pressures arising from increased operating costs; and\nWHEREAS municipal fees and administrative charges should not create unnecessary barriers for small business operators; and\nWHEREAS the current Taxi Plate Transfer Fee of $4,196 represents a significant financial burden on taxi plate holders seeking to transfer a plate; and\nWHEREAS the current fee of $3,953 charged upon the death of a taxi plate holder where two or more plates are being transferred creates an additional cost burden on surviving family members during an already difficult period; and\nWHEREAS current licensing fees are an additional cost to the increased operating costs for taxicabs; and\nWHEREAS reducing these fees, even temporarily, would support small business operators and assist families;\nTHEREFORE BE IT RESOLVED that Council direct staff to review the Taxi By-law fee schedule and, as part of the Draft Budget 2027 and associated user fee review, bring forward amendments to reduce the Taxi Plate Transfer Fee by 90 per cent, from $4,196 to $420; and\nBE IT FURTHER RESOLVED that Council direct staff to reduce the fee applicable upon the death of a taxi plate holder where two or more plates are transferred by 90 per cent, from $3,953 to $395; and\nBE IT FURTHER RESOLVED that staff report back on any required by-law amendments and implementation measures necessary to incorporate these revised fees effective upon passage of the budget; and\nBE IT FURTHER RESOLVED that staff identify any corresponding revenue impacts and options to offset such impacts.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "DIRECTION TO STAFF (Councillor J. Bradley)\nThat, in developing the Draft 2027 Transit Budget, staff work with the Transit Long-Range Financial Plan Working Group to identify opportunities to maintain and improve the affordability of transit fares across all fare classes, while maintaining reliable service and supporting the long-term financial sustainability of the transit system.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "DIRECTION TO STAFF (Councillor J. Chianello)\nThat staff be directed to identify any proposed reductions in municipal service levels, as well as areas of enhanced or additional investments in municipal services, in the 2027 Draft Budget transmittal report where feasible.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "9.2",
+            "title": "By-law to Authorize a $300 Million Debenture Issue",
+            "attachments": [
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343902",
+                "attachment_title": "Report - By-law to Authorize a $300 Million Debenture Issue.pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343903",
+                "attachment_title": "Document 1 - Debenture By-law authorizing the issue of a $300 million debenture.pdf"
+              }
+            ],
+            "description": "File No. ACS2026-FCS-FIN-0025 - City-wide",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "Report Recommendation(s)\nThat City Council enact a Debenture By-law substantially in the form attached as Document 1 to authorize the issuance of a debenture in the total principal amount of $300 million.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "10.",
+        "title": "Nominating Committee Report 1",
+        "attachments": [],
+        "description": "Rising from the Nominating Committee meeting of December 7, 2026.",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "10.1",
+            "title": "Appointments of Members of Council to committees, boards and other bodies for the 2026-2030 Term of Council",
+            "attachments": [
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343905",
+                "attachment_title": "Coverpage - Members of Council Appointments 2026-2030.pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343906",
+                "attachment_title": "Report - Members of Council Appointments 2026-2030 (AODA).pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343907",
+                "attachment_title": "Document 1 - Members Survey Form 2026-2030 EN (AODA).pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343908",
+                "attachment_title": "Document 1 - Members Survey Form 2026-2030 FR.pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343909",
+                "attachment_title": "Document 2 - PSB Diversity Plan EN (AODA).pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343910",
+                "attachment_title": "Document 2 - PSB Diversity Plan FR (AODA).pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343911",
+                "attachment_title": "Document 3 - FCM Support Resolution EN.pdf"
+              }
+            ],
+            "description": "File No. ACS2026-OCC-CCS-0115 - City-wide",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "Committee Recommendation(s) as amended\n7. That Council appoint the following Members of Council to the corresponding positions, as follows, in addition to the Mayor or his designate as an ex officio Member of each Selection Panel:\nCommittees\na. \u00a0 \u00a0Built Heritage Committee Selection Panel\nb. \u00a0 \u00a0Court of Revision Selection Panel\nc. \u00a0 \u00a0Digital Innovation in Government and Information Technology Sub-Committee Selection Panel\nBoards\nd. \u00a0 \u00a0Committee of Adjustment Selection Panel\ne. \u00a0 \u00a0Mohr\u2019s Landing/Quyon Port Authority Board of Directors Selection Panel\nf. \u00a0 \u00a0Ottawa Board of Health Selection Panel\ng. \u00a0 \u00a0Ottawa Police Service Board Selection Panel\nh. \u00a0 \u00a0Ottawa Public Library Board Selection Panel:\ni. \u00a0 \u00a0Property Standards and License Appeals Committee Selection Panel\nj. \u00a0 \u00a0Ottawa Convention Centre (Rogers Centre Ottawa) Board of Directors Selection Panel\nAdvisory Committees\nk. \u00a0 \u00a0Accessibility Advisory Committee Selection Panel\nl. \u00a0 \u00a0Community Safety and Well-Being Advisory Committee Selection Panel\nm. \u00a0 \u00a0French Language Services Advisory Committee Selection Panel\nn. \u00a0 \u00a0Planning Advisory Committee Selection Panel\n8. That Council appoint the following Members of Council to the corresponding positions, as follows:",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried as amended",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-08",
+                "motion_moved_by": "L. Dudas",
+                "motion_seconded_by": "M. Sutcliffe",
+                "motion_text": "BE IT RESOLVED that Councillor Rawlson King be appointed as the Vice-Chair of Built Heritage Committee in place of Councillor Ariel Troster; and\nBE IT FURTHER RESOLVED that Council create a Council Liaison for Francophone Affairs and the 2028 Francophonie Summit / Agent(e) de liaison du Conseil pour les affaires francophones et le Sommet de la Francophonie 2028, and that Councillor St\u00e9phanie Plante be appointed to this role; and\nBE IT FURTHER RESOLVED that Council create a Council Liaison for Climate Resilience and Infrastructure Innovation, and that Councillor Sean Devine be appointed to this role; and\nBE IT FURTHER RESOLVED that Council appoint the following Members to the Transit LRFP Working Group:",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "11.",
+        "title": "City Clerk",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "11.1",
+            "title": "Reopened Inquiries from the 2022-2026 Term of Council",
+            "attachments": [
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343900",
+                "attachment_title": "Report - Reopened Inquiries from the 2022-2026 Term of Council.pdf"
+              },
+              {
+                "link": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343901",
+                "attachment_title": "Document 1 - Inquiries to remain open from the 2022-2026 Term of Council.pdf"
+              }
+            ],
+            "description": "File No. ACS2026-OCC-CCS-0117 - City-wide",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "Report Recommendation(s)\nThat City Council receive this report for information.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Received",
+                "post_motion_text": ""
+              },
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-09",
+                "motion_moved_by": "I. Skalski",
+                "motion_seconded_by": "D. Brown",
+                "motion_text": "THEREFORE BE IT RESOLVED that Document 1 of the report titled, \u201cReopened Inquiries from the 2022-2026 Term of Council,\u201d be amended to provide that the following additional Inquiries from Document 5 of the 2026-2030 Council Governance Review report remain open:",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "12.",
+        "title": "In Camera Items",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [
+          {
+            "premotion_text": "",
+            "motion_number": "2026-02-10",
+            "motion_moved_by": "M. Luloff",
+            "motion_seconded_by": "S. Devine",
+            "motion_text": "BE IT RESOLVED that City Council resolve in camera pursuant toProcedure By-law 2025-100, Subsections 13(1)(h), information explicitly supplied in confidence to the municipality or local board by Canada, a province or territory or a Crown agency of any of them; and 13(1)(k) a position, plan, procedure, criteria or instruction to be applied to any negotiations carried on or to be carried on by or on behalf of the municipality or local board, with respect to the report titled Development Charge Reduction Program Update.\nBE IT FURTHER RESOLVED theRules of Procedurebe suspended to receive and consider the confidential report from the City Solicitor titledOntario Land Tribunal Partial Resolutiondue to the time sensitivity of the matter; and\nBE IT FURTHER RESOLVED that City Council remain in camera pursuant to Procedure By-law 2025-100, Subsections 13 (1)(e), litigation or potential litigation affecting the City, and 13(1)(f), the receiving of advice that is subject to solicitor-client privilege, including communications necessary for that purpose with respect to the report titledOntario Land Tribunal Partial Resolution.",
+            "motion_votes": {},
+            "dissent_voters": [],
+            "motion_result": "Carried",
+            "post_motion_text": "Council resolved in camera at 12:03 pm.In Camera SessionIn Council (Open Session)Council resumed in open session at 2:01 pm.Upon resuming in open session, Mayor Sutcliffe advised that Council just met in camera pursuant to the Procedure By-law (By-law No. 2025-100), as follows:Subsection 13(1)(h),information explicitly supplied in confidence to the municipality or local board by Canada, a province or territory or a Crown agency of any of them; and 13(1)(k), a position, plan, procedure, criteria or instruction to be applied to any negotiations carried on or to be carried on by or on behalf of the municipality or local board, to receive information from staff with respect to \u201cDevelopment Charge Reduction Program Update.\u201d"
+          }
+        ],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "12.1",
+            "title": "Development Charge Reduction Program Update",
+            "attachments": [],
+            "description": "To be considered In Camera pursuant to Procedure By-law 2025-100, Subsections 13(1)(h), information explicitly supplied in confidence to the municipality or local board by Canada, a province or territory or a Crown agency of any of them; and 13(1)(k) a position, plan, procedure, criteria or instruction to be applied to any negotiations carried on or to be carried on by or on behalf of the municipality or local board.\nReporting out date: following Council consideration",
+            "minutes": "During the closed session, no votes were taken other than procedural motions and/or directions to staff. Upon resuming in open session, Council carried the report recommendations as outlined below.",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "",
+                "motion_seconded_by": "",
+                "motion_text": "Report Recommendation(s)\nThat Council:",
+                "motion_votes": {},
+                "dissent_voters": [
+                  "Menard"
+                ],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "12.2",
+            "title": "Ontario Land Tribunal Partial Resolution",
+            "attachments": [],
+            "description": "To be considered in camera pursuant to Procedure By-law (By-law No. 2025-100), Subsections 13 (1)(e), litigation or potential litigation affecting the City, including proceedings before administrative tribunals, and 13(1)(f), the receiving of advice that is subject to solicitor-client privilege, including communications necessary for that purpose. As the content of the in camera update contains information pertaining to the legal aspects of the subject matter, the material falls within the exception contemplated by Subsections 13(1)(e) and (f) of City Council\u2019s Procedure By-Law. As such, this matter will be reported out upon resolution/disposition of the OLT matter.",
+            "minutes": "",
+            "motions": []
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "13.",
+        "title": "Motion to Adopt Reports",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [
+          {
+            "premotion_text": "",
+            "motion_number": "2026-02-11",
+            "motion_moved_by": "M. Luloff",
+            "motion_seconded_by": "S. Devine",
+            "motion_text": "That reports from the Finance and Corporate Services Department entitled \u201cProposed 2027 Budget Directions, Timeline and Consultation Process\u201d and \u201cBy-law to Authorize a $300 Million Debenture Issue\u201d, Nominating Committee Report 1, the report from the City Clerk entitled \u201cReopened Inquiries from the 2022-2026 Term of Council,\u201d the report from Finance and Corporate Services Department entitled \u201cDevelopment Charge Reduction Program Update\u201d and the report from the City Solicitor entitled \u201cOntario Land Tribunal Partial Resolution\u201d be received and adopted as amended.",
+            "motion_votes": {},
+            "dissent_voters": [],
+            "motion_result": "Carried",
+            "post_motion_text": ""
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "14.",
+        "title": "Motions of Which Notice Has Been Previously Given",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "14.1",
+            "title": "Carlington West Gateway Speed Measure",
+            "attachments": [],
+            "description": "Deferred from the City Council meeting of November 25, 2026.",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "12026-02-12",
+                "motion_moved_by": "R. Brockington",
+                "motion_seconded_by": "R. King",
+                "motion_text": "WHEREAS the Carlington neighbourhood of River Ward currently has a default speed limit of 40 km/h on residential streets, established as part of the Entry Gateway Speed Limit (traffic calming) initiative;\nWHEREAS the Carlington Community Association Transportation Committee has worked closely with the local Councillor in recent years to identify, pursue, and implement various traffic calming initiatives within the neighbourhood and the Carlington Community Association is supportive of this motion;\nWHEREAS Council approved Motion ACS2025-OCC-CCS-0080 on July 23, 2025, which reduced the speed limit from 40 km/h to 30 km/h on residential streets within Carlington East, bounded by Carling Avenue, Fisher Avenue, Kingston Avenue, and Merivale Road (excluding arterial roads), and there is now a strong local desire to complete the phased-in approach by amending the speed limit on local residential streets from 40 km/h to 30 km/h in the Carlington West area;\nTHEREFORE BE IT RESOLVED that Council approve reducing the speed limit from 40 km/h to 30 km/h in Carlington West within the area bounded by Carling Avenue to the north, Merivale Road to the east, Caldwell Avenue to the south and Clyde Avenue to the west (excluding arterial roads) and that the speed limit change be implemented through the gateway signage (traffic calming) initiative,\nAND BE IT FURTHER RESOLVED that the costs associated with this implementation in 2027 be covered by Traffic Services, as part of its revised Speed Zoning Policy or if that is deferred and/or not implemented in 2027, the River Ward (Ward 16) traffic calming budget.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "14.2",
+            "title": "50 Priority Intersections",
+            "attachments": [],
+            "description": "Note: The Sutcliffe/Carr Motion of which Notice was previously given at the November 25, 2026, City Council meeting was replaced with the following revised motion pursuant to Subsection 59(5) of the Procedure By-law.",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-13",
+                "motion_moved_by": "M. Sutcliffe",
+                "motion_seconded_by": "M. Carr",
+                "motion_text": "WHEREAS Ottawa is one of the most rapidly growing municipalities in Ontario; and\nWHEREAS growth has at times outpaced infrastructure in some neighbourhoods and communities; and\nWHEREAS these challenges are being most acutely felt when it comes to transportation management; and\nWHEREAS Ottawa has a large backlog of intersections awaiting warranted traffic control devices, and other high-ranking intersections requiring safety improvements; and\nWHEREAS Ottawa has also been experiencing a significant increase in fatal and major injury vehicle collisions in 2026; and\nWHEREAS intersections are an emphasis area of the current Road Safety Action Plan; and\nWHEREAS these issues can be mitigated more effectively through a re-prioritized funding strategy targeting the highest-need intersections.\nTHEREFORE BE IT RESOLVED that, as part of Budget 2027 and the Road Safety Action Plan refresh, staff be directed to develop and report to Council through the Public Works and Infrastructure Committee on a list of Ottawa\u2019s 50 Priority Intersections; and\nBE IT FURTHER RESOLVED that the criteria for developing this list include:\nBE IT FURTHER RESOLVED that as part of the report back to committee later in 2027, a funding strategy be developed such that all 50 of these intersections will be completed or at an advanced stage of implementation no later than Q3 2030.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "15.",
+        "title": "Motions Requiring Suspension of the Rules of Procedure",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "15.1",
+            "title": "Use of Mooney\u2019s Bay Parking Lot",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-14",
+                "motion_moved_by": "R. Brockington",
+                "motion_seconded_by": "L. Dudas",
+                "motion_text": "That the Rules of Procedure be suspended to consider the following motion so that staff can implement the recommendations and negotiate the necessary agreement as quickly as possible.\nWHEREAS St. Patrick\u2019s Home of Ottawa located at 2865 Riverside Drive is the site of a major construction project that will result in parking needs that cannot be accommodated on their site; and\nWHEREAS St Patrick\u2019s have requested the ability for staff and workers to use the Mooney\u2019s Bay Park parking lot during the construction period; and\nWHEREAS parking in City parks for unrelated uses is generally not permitted if it is unrelated to use of the park; and\nWHEREAS the Parks and Facilities By-law 2025-251 provides the general hours of operation of parks is 5 a.m. to 11 p.m.;\nTHEREFORE BE IT RESOLVED that Council approve the issuance of a park permit to allow the St. Patrick\u2019s Home of Ottawa to use a designated portion of the Mooney\u2019s Bay Park parking lot during the construction period for staff and worker parking on the following dates and times:\nBE IT FURTHER RESOLVED that the General Manager of Recreation Culture and Facilities Services be directed to negotiate an agreement between the City and St. Patrick\u2019s Home of Ottawa to arrange for the winter maintenance of a portion of the Mooney\u2019s Bay Park parking lot at the expense of St. Patrick\u2019s Home to temporarily accommodate additional parking as required to meet their parking needs.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "15.2",
+            "title": "Municipal Cybersecurity and Data Protection",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-15",
+                "motion_moved_by": "L. Dudas",
+                "motion_seconded_by": "C. Curry",
+                "motion_text": "That the Rules of Procedure be suspended to consider the following motion, in light of emerging cybersecurity threats, including those enabled by artificial intelligence, to allow staff to provide information in a timely manner.\nWHEREAS the City of Ottawa collects and maintains residents\u2019 personal information to deliver municipal programs and services and has a responsibility to protect that information from unauthorized access, use or disclosure; and\nWHEREAS the cybersecurity threat environment is evolving rapidly, with increased use of automated and artificial intelligence-enabled tools to identify vulnerabilities and conduct attacks more quickly and at greater scale; and\nWHEREAS recent cybersecurity incidents affecting federal government systems have heightened public concern about the security of personal information held by public institutions; and\nWHEREAS advances in quantum computing could eventually compromise widely used encryption methods, and the Canadian Centre for Cyber Security has recommended that organizations begin planning for the transition to standardized post-quantum cryptography; and\nWHEREAS residents should have access to clear and meaningful information about how the City protects their personal information, while recognizing that sensitive technical and operational details must remain confidential to protect the City\u2019s systems and cyber defenses;\nTHEREFORE BE IT RESOLVED THAT Council direct staff to prepare a high-level, public-facing memorandum outlining the City's existing approach to protecting residents' personal information, including its cybersecurity governance framework, \u00a0legislated privacy obligations and associated policies and procedures, ongoing risk management practices and consideration of emerging cybersecurity threats and recognized industry guidance; and\nBE IT FURTHER RESOLVED THAT the memorandum be developed within the City's existing cybersecurity strategy and governance framework, with the Chief Information Security Officer determining, in consultation with the City Clerk and City Solicitor, the nature and level of information suitable for public disclosure, ensuring that no information is released that could compromise the security, integrity or resilience of City systems, infrastructure or information.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "16.",
+        "title": "Notices of Motion (for Consideration at Subsequent Meeting)",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "16.1",
+            "title": "Stittsville Community Micro-Grant Program",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "C. Walton",
+                "motion_seconded_by": "L. Johnson",
+                "motion_text": "WHEREAS the Stittsville Community Micro-Grant Program is a Councillor-led program available through an application process to Stittsville residents and organizations seeking to establish new events and initiatives that encourage social connection and interaction in Stittsville; and\nWHEREAS on April 3, 2024, Council approved an exemption to the Council Expense Policy to allow for the allocation of funds to individuals in the form of micro-grants from the Ward 6 Constituency Services Budget, within the 3.5% annual budget limit on donations and sponsorships; and\nWHEREAS on January 22, 2025, Council approved Motion No. 2025-49-05 to continue this exemption until the end of the 2022\u20132026 Term of Council; and\nWHEREAS in 2026 the program received 18 applications and allocated $2,000 in micro-grants to 11 community events and initiatives, supporting neighbourhood gatherings, arts and recreation activities, and environmental projects that bring residents together and strengthen community connections; and\nWHEREAS the Ward 6 Councillor wishes to relaunch and continue the Stittsville Community Micro-Grant Program during the 2026\u20132030 Term of Council to support community-building activities and opportunities for residents to connect with their neighbours;\nTHEREFORE BE IT RESOLVED that Council approve an exemption to the prohibition on contributions to individuals under section 4(b) of the Council Expense Policy to permit the allocation of funds to individuals in the form of micro-grants from the Ward 6 Constituency Services Budget for the purposes of relaunching and continuing the Stittsville Community Micro-Grant Program, with all such grants counting toward the existing 3.5% annual budget limit on donations and sponsorships; and\nBE IT FURTHER RESOLVED that any micro-grant awarded through the program remain subject to all other provisions of the Council Expense Policy, including requirements for public disclosure of the contributions and the micro-grant recipients; and\nBE IT FURTHER RESOLVED that this exemption take effect upon Council approval and remain in effect until the end of the 2026\u20132030 Term of Council.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "16.2",
+            "title": "Streetlight repairs",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "L. Dudas",
+                "motion_seconded_by": "C. Walton",
+                "motion_text": "WHEREAS streetlights are a critical part of the City\u2019s transportation and public-safety infrastructure; and\nWHEREAS prolonged outages can create safety concerns, particularly when several consecutive lights are affected or when outages occur near intersections, schools, parks, transit stops, pedestrian crossings or multi-use pathways; and\nWHEREAS while many streetlight outages can be addressed through routine maintenance, failures involving underground cables, conduit systems, electrical services or other supporting infrastructure can require specialized testing, excavation, utility coordination with Hydro Ottawa and significant capital work; and\nWHEREAS the complexity of these repairs can result in streetlights remaining out of service for extended periods while staff triage and address repairs;\nTHEREFORE BE IT RESOLVED THAT Council direct staff to report back in Q2 2027 on major streetlight infrastructure repairs, including trends in the number and duration of repairs over the past five years, the current backlog and available repair capacity per year, and how public safety considerations are incorporated into the prioritization of repairs; and\nBE IT FURTHER RESOLVED THAT the report include information on what may be required to reduce major repair timelines and eliminate the current backlog within five years.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "16.3",
+            "title": "Commemorative Naming \u2013 Park Bench Dedication \u2013 Neill-Nesbitt Park",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "W. Lo",
+                "motion_seconded_by": "D. Hill",
+                "motion_text": "WHEREAS Bernadette Kilborn and John Cau are well-known and respected community members, particularly among dog owners in the neighbourhoods surrounding Neill-Nesbitt Park; and\nWHEREAS John, known as the candy man for always carrying treats made by Bernadette for other dogs, passed away in mid-2026 following a lengthy illness; and\nWHEREAS other residents in the neighbourhood have expressed a desire for a plaque on a nearby park bench; and\nWHEREAS the Bench Dedication Program has been paused pending a review; and\nWHEREAS staff are willing to add the plaque (at cost) to one of the two new benches at Neill-Nesbitt Park installed earlier this year; and\nTHEREFORE BE IT RESOLVED that a commemorative bench plaque be installed on one of the two new benches installed earlier this year at Neill-Nesbitt Park; and\nBE IT FURTHER RESOLVED that the plaque reads:\nRemembering our beloved friends Bernadette Kilborn and John Cau\n- Their neighbourhood friends and dog pals\nBE IT FURTHER RESOLVED that costs associated with the production, delivery, and installation of the commemorative bench plaque be charged to the Ward 24 Councillor\u2019s office budget; and\nBE IT FURTHER RESOLVED that all text shall be bilingual and subject to approval by the General Manager of Recreation, Cultural, and Facility Services.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              }
+            ]
+          },
+          {
+            "agenda_item_number": "16.4",
+            "title": "Commemorative Naming \u2013 Troy Richmyre Park",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "",
+                "motion_moved_by": "W. Lo",
+                "motion_seconded_by": "D. Hill",
+                "motion_text": "WHEREAS on 10 July 2024, City Council approved the Commemorative Naming Policy, but in keeping with the Municipal Act, 2001, Council may assign a commemorative name by resolution notwithstanding the provisions included in the policy; and\nWHEREAS Troy Richmyre was a Barrhaven East resident who spent much of his childhood at Chapman Mills Park in the neighbourhood where his family still resides; and\nWHEREAS Troy was known among neighbours and other neighbourhood kids as a shining light, a best friend, and a beloved family member; and\nWHEREAS Troy died in 2022 after two years of health challenges, but was cared for and supported by countless health care professionals who were already under immense pressure at the height of the pandemic; and\nWHEREAS in recognition of the extraordinary care Troy received, the Troy William Richmyre Healthcare Services Bursary was created, presented annually to multiple local graduating high school students accepted into a post-secondary program in the health care and a health care-related field; and\nWHEREAS Chapman Mills Park has been adopted in Troy\u2019s name since his death, and became known by some as \u201cthe\u201d Troy Richmyre Park; and\nTHEREFORE BE IT RESOLVED that the park currently known as Chapman Mills Park (139 Windhurst Drive) be renamed Troy Richmyre Park; and\nBE IT FURTHER RESOLVED that all costs related to the park renaming be funded through the Ward 24 cash-in-lieu account; and\nBE IT FURTHER RESOLVED that all text for signage shall be bilingual and subject to approval by the General Manager of Recreation, Cultural, and Facility Services.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "17.",
+        "title": "Motion to Introduce By-laws",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "17.1",
+            "title": "Three Readings",
+            "attachments": [],
+            "description": "",
+            "minutes": "",
+            "motions": [
+              {
+                "premotion_text": "",
+                "motion_number": "2026-02-16",
+                "motion_moved_by": "M. Luloff",
+                "motion_seconded_by": "S. Devine",
+                "motion_text": "That the by-laws listed on the Agenda under Motion to Introduce By-laws, Three Readings, be read and passed.\n2026-513 \u00a0 \u00a0A by-law of the City of Ottawa to authorize the borrowing upon additional sinking fund debentures in the aggregate principal amount of $300,000,000.00 towards the cost of certain capital works of the City of Ottawa.2026-514 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law No. 2017-180 respecting the appointment of Municipal Law Enforcement Officers in accordance with private property parking enforcement.2026-515 \u00a0 \u00a0A bylaw of the city of Ottawa to amend By-law No. 2003-499 respecting the designation of fire routes.2026-516 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law 2003-498 to correct clerical errors.2026-517 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law 2003-445 to correct clerical errors.2026-518 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law 2007-338, as amended, to appoint Municipal Law Enforcement Officers in the Special Constable Unit of the Transit Services Department.2026-519 \u00a0 \u00a0A by-law of the City of Ottawa to designate certain lands at Bilbao Private and Vistancia Private as being exempt from Part Lot Control.2026-520 \u00a0 \u00a0A by-law of the City of Ottawa to authorize the imposition of special charges on 915 Como Crescent (the \"benefitting property\").2026-521 \u00a0 \u00a0A by-law of the City of Ottawa respecting the delegation of authority to various officers of the City and to repeal By-law No. 2025-69, as amended.2026-522 \u00a0 \u00a0A by-law of the City of Ottawa to establish the position and duties of Auditor General of the City of Ottawa, including statutory powers, and to repeal By-law No. 2021-5, as amended.2026-523 \u00a0 \u00a0A by-law of the City of Ottawa to establish the position and duties of City Manager of the City of Ottawa, including statutory powers, and to repeal By-law No. 2025-68.2026-524 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law No. 2018-399 respecting a code of conduct for members of local boards.2026-525 \u00a0 \u00a0A by-law of the City of Ottawa to establish certain lands as common and public highway and assume them for public use (Ziegler Street).2026-526 \u00a0 \u00a0A by-law of the City of Ottawa to amend By-law No. 2025-156, being the Parking Administrative Penalty System By-law, as amended, to clarify references to parking by-laws.2026-527 \u00a0 \u00a0A by-law of the City of Ottawa to establish a lobbyist registry and establish the position and duties of the Lobbyist Registrar of the City of Ottawa and repeal By-law No. 2012-309, as amended.",
+                "motion_votes": {},
+                "dissent_voters": [],
+                "motion_result": "Carried",
+                "post_motion_text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "18.",
+        "title": "Confirmation By-law",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [
+          {
+            "premotion_text": "",
+            "motion_number": "2026-02-17",
+            "motion_moved_by": "M. Luloff",
+            "motion_seconded_by": "S. Devine",
+            "motion_text": "That the following by-law be read and passed:\nTo confirm the proceedings of the Council meeting of December 9, 2026.",
+            "motion_votes": {},
+            "dissent_voters": [],
+            "motion_result": "Carried",
+            "post_motion_text": ""
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "19.",
+        "title": "Inquiries",
+        "attachments": [],
+        "description": "",
+        "minutes": "",
+        "motions": [],
+        "sub_agendas_items": [
+          {
+            "agenda_item_number": "19.1",
+            "title": "OCC-2026-28 - Municipal Non-Disclosure Agreement (NDA) Policies and Governance Review",
+            "attachments": [],
+            "description": "",
+            "minutes": "Submitted by Councillor M. Carr\nIn light of recent discussion regarding non-disclosure agreements associated with the ALTO file, could staff undertake a scan of NDA policies and practices in major Canadian municipalities, including Toronto, Montreal, Calgary, Edmonton, Vancouver, Winnipeg and Halifax?\nAs part of this review, please examine Halifax's 2023 amendments respecting the approval of non-disclosure agreements and identify any comparable policies, reporting requirements, approval authorities, transparency measures, or council oversight mechanisms in other jurisdictions.\nIn conducting this jurisdictional scan, could staff identify:\nCould staff then advise whether Ottawa's current practices remain appropriate or whether any improvements should be considered, particularly for major files that may ultimately require Council consideration or approval?\nThe intent of this request is to ensure Ottawa's approach appropriately balances the need for confidentiality with Council's responsibility to exercise informed oversight and decision-making on significant municipal matters.",
+            "motions": []
+          },
+          {
+            "agenda_item_number": "19.2",
+            "title": "OCC-2026-29 - Impacts of ALTO on City Wards",
+            "attachments": [],
+            "description": "",
+            "minutes": "Submitted by Councillor D. Hill\nThe Federal government and its crown corporation VIA HFR \u2013 VIA TGF are in the process of implementing ALTO as a high speed rail corridor connecting Quebec City to Toronto. In October 2025 City Council passed a motion requesting staff work with VIA HFR \u2013 VIA TGF to ensure the unique impacts of ALTO to City of Ottawa neighbourhoods and infrastructure is considered as part of the project. In order to facilitate that coordination and advocacy, the General Manager of Planning negotiated an NDA between the City of Ottawa and VIA HFR \u2013 VIA TGF that included 21 city officials but did not include City Councillors.\nAs the federal government prepares for its next announcement on ALTO in the new year of 2027, could staff facilitate individual briefings between interested City Councillors and ALTO representatives in order to identify both the project\u2019s short term and long-term impact on the Councillor\u2019s ward? For an example of long-term impacts, Barrhaven West is currently home to Fallowfield Station. If ALTO replaces VIA Rail\u2019s trains as the primary mode of train transportation in and out of Ottawa, how would that impact Fallowfield station? As another example of long-term impacts, a Councillor\u2019s ward may be unaffected by the Ottawa to Montreal route currently under consideration, but the route\u2019s direction could impact how the Ottawa to Toronto corridor is constructed and impact that Councillor\u2019s ward in the near future.\nIn addition to arranging individual briefings for interested Councillors, when does City staff intend to provide a public briefing, or if required under the NDA in-camera briefing, to Council on the current status of the ALTO project and its potential implications for the City of Ottawa.",
+            "motions": []
+          },
+          {
+            "agenda_item_number": "19.3",
+            "title": "OCC-2026-30 - Flood Resilience & Infrastructure Investment Readiness",
+            "attachments": [],
+            "description": "",
+            "minutes": "Submitted by Councillor S. Devine\nThe Council-directed investigation into the July 2026 flooding is expected to report in 2027, following approval of the City's 2027 budget.\nGiven the potential for the investigation to identify infrastructure improvements requiring additional investment, Staff is asked to clarify:",
+            "motions": []
+          }
+        ]
+      },
+      {
+        "agenda_item_number": "20.",
+        "title": "Adjournment",
+        "attachments": [],
+        "description": "",
+        "minutes": "The meeting adjourned at 2:21 pm.",
+        "motions": [
+          {
+            "premotion_text": "",
+            "motion_number": "2026-02-18",
+            "motion_moved_by": "M. Luloff",
+            "motion_seconded_by": "S. Devine",
+            "motion_text": "That the proceedings of the City Council meeting of December 9, 2026, be adjourned.",
+            "motion_votes": {},
+            "dissent_voters": [],
+            "motion_result": "Carried",
+            "post_motion_text": ""
+          }
+        ]
+      }
+    ]
+  }
+}

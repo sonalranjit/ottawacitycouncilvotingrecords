@@ -1,0 +1,121 @@
+{
+  "run_at": "2026-12-16T19:22:20.123307",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "cb22e855-a3a8-446d-a562-21c3623b8598"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "cb22e855-a3a8-446d-a562-21c3623b8598",
+      "meeting_name": "City Council",
+      "meeting_date": "2026-12-09",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=cb22e855-a3a8-446d-a562-21c3623b8598&Agenda=PostMinutes&lang=English",
+      "reason": "calendar links changed",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Coverpage - Members of Council Appointments 2026-2030.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343987",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344457"
+          },
+          {
+            "attachment_title": "Document 1 - Debenture By-law authorizing the issue of a $300 million debenture.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343985",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344456"
+          },
+          {
+            "attachment_title": "Document 1 - Inquiries to remain open from the 2022-2026 Term of Council.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343983",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344454"
+          },
+          {
+            "attachment_title": "Document 1 - Members Survey Form 2026-2030 EN (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343989",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344459"
+          },
+          {
+            "attachment_title": "Document 1 - Members Survey Form 2026-2030 FR.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343990",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344460"
+          },
+          {
+            "attachment_title": "Document 2 - PSB Diversity Plan EN (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343991",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344461"
+          },
+          {
+            "attachment_title": "Document 2 - PSB Diversity Plan FR (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343992",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344462"
+          },
+          {
+            "attachment_title": "Document 3 - FCM Support Resolution EN.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343993",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344463"
+          },
+          {
+            "attachment_title": "OCC Draft Minutes 01 (EN).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343980",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344451"
+          },
+          {
+            "attachment_title": "OCC Draft Minutes 01 (FR).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343981",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344452"
+          },
+          {
+            "attachment_title": "Report - By-law to Authorize a $300 Million Debenture Issue.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343984",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344455"
+          },
+          {
+            "attachment_title": "Report - Members of Council Appointments 2026-2030 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343988",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344458"
+          },
+          {
+            "attachment_title": "Report - Reopened Inquiries from the 2022-2026 Term of Council.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343982",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344453"
+          }
+        ],
+        "removed": [
+          {
+            "attachment_title": "Proposed 2027 Budget Directions, Timeline and Consultations Process.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343986"
+          }
+        ],
+        "added": [
+          {
+            "attachment_title": "Proposed 2027 Budget Directions Timeline and Consultations Process - AODA.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344464"
+          }
+        ]
+      },
+      "before": {
+        "agenda_items": 40,
+        "motions": 31,
+        "votes": 26,
+        "attachments": 14
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 40,
+        "motions": 31,
+        "votes": 26,
+        "attachments": 14
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

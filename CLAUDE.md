@@ -54,6 +54,7 @@ Data flow: **eScribe REST API → CLI → HTML scraper → DuckDB → CSV export
 1. **`cli.py`** — fetches the meeting calendar via REST, filters meetings by name pattern using `fnmatch`, finds PostMinutes HTML documents in English, then calls the scraper for each meeting.
 
 2. **`meeting_minutes_scraper.py`** — downloads and parses meeting HTML with BeautifulSoup. Key functions: `parse_header()` (attendance), `parse_agenda_items()` (recursive descent for nested items), `parse_motion_voters()` (for/against tallies and individual voter names), `normalize_councillor_name()` (strips titles/suffixes).
+   - **`prose_motions.py`**: fallback for agenda items with no structured motions. The Ottawa Public Library Board types its motions into the description and minutes as text (`MOTION OPL 20261208/4` … `Results: Carried`). It reads the HTML, not the stored `minutes` column, which drops list items.
 
 3. **`db/`** — DuckDB storage layer:
    - `schema.py`: table definitions (`councillors`, `meetings`, `meeting_attendance`, `agenda_items`, `motions`, `votes`)
@@ -70,7 +71,7 @@ Data flow: **eScribe REST API → CLI → HTML scraper → DuckDB → CSV export
 
 ## Test Infrastructure
 
-`tests/test_terms.py` covers term resolution and per-term vote attribution. `tests/test_vote_kind.py` covers vote classification. `tests/test_attachment_links.py` covers link verification and whole-meeting repair (no network). `tests/test_horizonottawa_vs_exported.py` cross-checks exported CSVs (`datasets/exported-votes/`) against reference CSVs in `datasets/horizonottawa/votes_by_councillor/csv/`; both directories are gitignored and must exist locally.
+`tests/test_terms.py` covers term resolution and per-term vote attribution. `tests/test_vote_kind.py` covers vote classification. `tests/test_prose_motions.py` covers motions typed as text. `tests/test_attachment_links.py` covers link verification and whole-meeting repair (no network). `tests/test_horizonottawa_vs_exported.py` cross-checks exported CSVs (`datasets/exported-votes/`) against reference CSVs in `datasets/horizonottawa/votes_by_councillor/csv/`; both directories are gitignored and must exist locally.
 
 `conftest.py` provides `normalize_meeting_url()` and `CUTOFF_DATE`, and writes a Horizon Ottawa comparison report when the session ends.
 

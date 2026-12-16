@@ -557,7 +557,7 @@ def export_rss_feed(con: duckdb.DuckDBPyConnection, output_dir: Path, municipali
         result_str = motion_result or "No result recorded"
         if (no_recorded_vote and motion_result
                 and motion_result.lower().startswith("carried")
-                and not re.search(r"\(\d+\s+to\s+\d+\)", motion_result)):
+                and not re.search(r"\(\d+\s+to\s+\d+\)|\bdissent", motion_result, re.IGNORECASE)):
             result_str = f"{motion_result} Unanimously"
         item_label = f"{agenda_item_number} \u2013 {(item_title or '').strip()}".strip(" \u2013") if item_title else (agenda_item_number or "")
         title_text = f"{result_str}: {item_label}" if item_label else result_str

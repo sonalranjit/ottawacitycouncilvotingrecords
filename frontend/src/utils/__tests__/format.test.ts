@@ -84,6 +84,14 @@ describe('motionOutcome', () => {
     );
   });
 
+  it('does not call a result unanimous when it notes dissent', () => {
+    expect(motionOutcome('Carried (Dissent: Trustee Adam Smith)', 'none')).toEqual({
+      label: 'Carried (Dissent: Trustee Adam Smith)',
+      variant: 'carried',
+      showTally: false,
+    });
+  });
+
   it('labels dissent-reconstructed motions as Carried with Dissent, keeping the tally', () => {
     const outcome = motionOutcome('Carried', 'dissent', 23);
     expect(outcome.label).toBe('Carried with Dissent');

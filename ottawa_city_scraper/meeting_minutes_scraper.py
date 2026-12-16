@@ -8,6 +8,8 @@ import re
 
 from bs4 import BeautifulSoup
 
+from .prose_motions import parse_prose_motions, text_blocks
+
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 OTTAWA_ESCRIBE_MEETINGS_BASE_URL = "https://pub-ottawa.escribemeetings.com"
@@ -194,6 +196,7 @@ def parse_agenda_item_container(agenda_item_container: BeautifulSoup) -> dict:
         description_parts = []
         minutes_parts = []
         motions = []
+        prose_blocks = []
         agenda_item_content_rows = agenda_item.find_all('div', class_='AgendaItemContentRow', recursive=False)
         for agenda_item_content_row in agenda_item_content_rows:
             agenda_item_description = agenda_item_content_row.find('div', class_='AgendaItemDescription', recursive=False)
@@ -207,6 +210,12 @@ def parse_agenda_item_container(agenda_item_container: BeautifulSoup) -> dict:
                 minutes_parts.append(agenda_item_minutes_text)
             if agenda_item_motions is not None:
                 motions.extend(parse_agenda_item_motions(agenda_item_motions))
+            # A typed motion can start in the description and end in the minutes.
+            for element in (agenda_item_description, agenda_item_minutes):
+                if element is not None:
+                    prose_blocks.extend(text_blocks(element))
+        if not motions:
+            motions = parse_prose_motions(prose_blocks)
         parsed_agenda_item_container["description"] = "\n".join(description_parts)
         parsed_agenda_item_container["minutes"] = "\n".join(minutes_parts)
         parsed_agenda_item_container["motions"] = motions

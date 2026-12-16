@@ -68,6 +68,10 @@ export function motionOutcome(result: string, voteKind?: VoteKind, voteCount = 0
     if (kind === 'dissent') {
       return { label: 'Carried with Dissent', variant: 'carried', showTally: true, note: DISSENT_NOTE };
     }
+    // "Carried (Dissent: Trustee A. Smith)": who dissented is noted, but there is no tally
+    if (kind === 'none' && /\bdissent/i.test(r)) {
+      return { label: r, variant: 'carried', showTally: false };
+    }
     if (kind === 'none' && !EMBEDDED_TALLY_RE.test(r)) {
       return { label: `${r} Unanimously`, variant: 'carried', showTally: false };
     }

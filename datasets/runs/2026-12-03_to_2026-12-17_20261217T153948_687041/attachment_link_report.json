@@ -1,0 +1,81 @@
+{
+  "run_at": "2026-12-17T15:42:14.084850",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "a36bcdc7-7e2d-4490-8430-065f594b64af"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "a36bcdc7-7e2d-4490-8430-065f594b64af",
+      "meeting_name": "Nominating Committee",
+      "meeting_date": "2026-12-07",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=a36bcdc7-7e2d-4490-8430-065f594b64af&Agenda=PostMinutes&lang=English",
+      "reason": "calendar links changed",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "Document 1 English - Members Survey Form 2026-2030 EN (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343561",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344472"
+          },
+          {
+            "attachment_title": "Document 1 French - Members Survey Form 2026-2030 FR.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343562",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344473"
+          },
+          {
+            "attachment_title": "Document 2 English - PSB Diversity Plan EN (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343563",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344474"
+          },
+          {
+            "attachment_title": "Document 2 French - PSB Diversity Plan FR (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343564",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344475"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343558",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344469"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343559",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344470"
+          },
+          {
+            "attachment_title": "Report - Members of Council Appointments 2026-2030 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343560",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344471"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 6,
+        "motions": 9,
+        "votes": 0,
+        "attachments": 7
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 6,
+        "motions": 9,
+        "votes": 0,
+        "attachments": 7
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

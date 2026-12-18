@@ -1,0 +1,76 @@
+{
+  "run_at": "2026-12-18T15:41:07.153637",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "e64f5126-ce07-49e2-a3c8-25b3078849be"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "e64f5126-ce07-49e2-a3c8-25b3078849be",
+      "meeting_name": "Ottawa Public Library Board",
+      "meeting_date": "2026-12-08",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=e64f5126-ce07-49e2-a3c8-25b3078849be&Agenda=PostMinutes&lang=English",
+      "reason": "calendar links changed",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "2023-2026 Term of Board Key Achievements and Legacy Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343807",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344485"
+          },
+          {
+            "attachment_title": "Avis - Renseignements concernant la r\u00e9union.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343805",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344483"
+          },
+          {
+            "attachment_title": "Central branch at \u0100dis\u014dke \u2013 Update on Operational Planning.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343808",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344486"
+          },
+          {
+            "attachment_title": "Draft Minutes 36 - EN.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343806",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344484"
+          },
+          {
+            "attachment_title": "Notices - Meeting Information.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343804",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344482"
+          },
+          {
+            "attachment_title": "Ottawa Public Library Board and Ottawa City Council Written Agreement Update.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=343809",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344487"
+          }
+        ],
+        "removed": [],
+        "added": []
+      },
+      "before": {
+        "agenda_items": 22,
+        "motions": 0,
+        "votes": 0,
+        "attachments": 6
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 22,
+        "motions": 0,
+        "votes": 0,
+        "attachments": 6
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}

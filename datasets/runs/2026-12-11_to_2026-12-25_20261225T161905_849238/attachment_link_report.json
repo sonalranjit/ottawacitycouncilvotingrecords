@@ -1,0 +1,185 @@
+{
+  "run_at": "2026-12-25T16:21:32.727927",
+  "dry_run": false,
+  "aborted": false,
+  "totals": {
+    "due": 60,
+    "checked": 60,
+    "unchanged": 59,
+    "repaired": 1,
+    "would_repair": 0,
+    "failed": 0
+  },
+  "repaired_meeting_ids": [
+    "0e176a88-8996-4b96-bdaf-38624bd64786"
+  ],
+  "repaired": [
+    {
+      "meeting_id": "0e176a88-8996-4b96-bdaf-38624bd64786",
+      "meeting_name": "Planning and Housing Committee",
+      "meeting_date": "2026-11-04",
+      "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=0e176a88-8996-4b96-bdaf-38624bd64786&Agenda=PostMinutes&lang=English",
+      "reason": "routine re-check",
+      "links": {
+        "replaced": [
+          {
+            "attachment_title": "10.1 - Document 2 - CIL Parkland Balances Q3 2026.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339730",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344418"
+          },
+          {
+            "attachment_title": "10.1 - IPD - Cash in Lieu of Parkland - Q3 2026.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339729",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344417"
+          },
+          {
+            "attachment_title": "4.1 - OCC-2026-18 Inquiry - Carr - Habitat for Humanity.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339742",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344430"
+          },
+          {
+            "attachment_title": "5.1 - ACS2026-PDB-PSX-0076 - ZBLA - 1740 1754 1760 St Laurent Boulevard and 700 Mountaineer Private.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339744",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344431"
+          },
+          {
+            "attachment_title": "6.1 - ACS2026-SI-HSI-0017 - Build Ottawa Annual Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339727",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344415"
+          },
+          {
+            "attachment_title": "6.1 - Document 1 - Build Ottawa Annual Report and Financial Statements 2025.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339728",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344416"
+          },
+          {
+            "attachment_title": "7.1 - ACS2026-PDB-PS-0063 - S-4 Leitrim West of Bank Future Neighbourhood.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339731",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344419"
+          },
+          {
+            "attachment_title": "7.1 - Document 10 - Hydrogeological Study.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339738",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344426"
+          },
+          {
+            "attachment_title": "7.1 - Document 4 - Demonstration Plan.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339732",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344420"
+          },
+          {
+            "attachment_title": "7.1 - Document 5 - Serviceability Report (1).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339733",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344421"
+          },
+          {
+            "attachment_title": "7.1 - Document 6 - Community Transportation Study.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339734",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344422"
+          },
+          {
+            "attachment_title": "7.1 - Document 7 - Environmental Impact Study.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339735",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344423"
+          },
+          {
+            "attachment_title": "7.1 - Document 8 - Addendum to the Environmental Impact Study.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339736",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344424"
+          },
+          {
+            "attachment_title": "7.1 - Document 9 - Addendum 2 to the Environmental Impact Study .pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339737",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344425"
+          },
+          {
+            "attachment_title": "7.2 - ACS2026-PDB-PS-0071 - Lifting of Part-Lot Control  230 Smyth Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339739",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344427"
+          },
+          {
+            "attachment_title": "7.3 - ACS2026-PDB-PSX-0074  - Zoning By-law Amendment  1345 Baseline Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339749",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344436"
+          },
+          {
+            "attachment_title": "7.4 - ACS2026-PDB-PS-0074 - Repeal of Zoning By-law Amendment 3930 Riverside Drive.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339740",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344428"
+          },
+          {
+            "attachment_title": "7.5 - ACS2026-PDB-PSX-0003 -Temporary Zoning By-law Amendment - 3971 Greenbank Road.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339746",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344433"
+          },
+          {
+            "attachment_title": "7.6 - ACS2026-PDB-PSX-0033 - Zoning By-law Amendment - 3400 and 3428 Woodroffe Avenue.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339747",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344434"
+          },
+          {
+            "attachment_title": "7.7 - ACS2026-PDB-PSX-0045 - Zoning By-law Amendment - 475 Terry Fox Drive Report.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339748",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344435"
+          },
+          {
+            "attachment_title": "7.8 - ACS2026-PDB-PS-0072 - OLT Settlement -OPA and ZBLA - 2175 Prince of Wales Drive.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339741",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344429"
+          },
+          {
+            "attachment_title": "8.1 - ACS2026-OCC-CCS-0112 - Status Update - Inquiries and Motions.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339745",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344432"
+          },
+          {
+            "attachment_title": "9.1 - ACS2026-OCC-CCS-0111 - Motion - Parkland Dedication Allocation Temporary Waiver.pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339726",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344414"
+          },
+          {
+            "attachment_title": "Public Notices English - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339724",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344412"
+          },
+          {
+            "attachment_title": "Public Notices French - Hybrid Standing Committee 2025 (AODA).pdf",
+            "old_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339725",
+            "new_url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344413"
+          }
+        ],
+        "removed": [
+          {
+            "attachment_title": "3.1 - PHC Draft Minutes 71 EN.pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=339743"
+          }
+        ],
+        "added": [
+          {
+            "attachment_title": "PHC Final Minutes 71 (EN).pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344437"
+          },
+          {
+            "attachment_title": "PHC Final Minutes 71 (FR).pdf",
+            "url": "https://pub-ottawa.escribemeetings.com/filestream.ashx?DocumentId=344438"
+          }
+        ]
+      },
+      "before": {
+        "agenda_items": 30,
+        "motions": 14,
+        "votes": 0,
+        "attachments": 26
+      },
+      "status": "repaired",
+      "after": {
+        "agenda_items": 30,
+        "motions": 14,
+        "votes": 0,
+        "attachments": 27
+      }
+    }
+  ],
+  "would_repair": [],
+  "failed": []
+}
